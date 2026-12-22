@@ -24,7 +24,7 @@ const client = [
 const Testimonial = () => {
   return (
     <div className='py-10' id='6'>
-      <div className=' pb-10 pt-36 max-w-4xl mx-auto'>
+      <div className=' pb-10  max-w-4xl mx-auto'>
         <div className='text-center space-y-10'>
           <div className='space-y-4'>
             <h1 className='text-base md:text-lg font-bold'>Testimonials</h1>

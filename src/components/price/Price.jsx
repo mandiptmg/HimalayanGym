@@ -61,7 +61,9 @@ const Price = () => {
   })
   return (
     <div id='4' className='py-10'>
-      <div className='space-y-4  w-[90vw] mx-auto'>
+      <div className=' w-[90vw] mx-auto'>
+      <div className='space-y-4'>
+
         <h1 className='text-sm font-bold uppercase md:text-base'>
           OUR PRICING{' '}
         </h1>
@@ -119,6 +121,8 @@ const Price = () => {
           })}
         </Swiper>
       </div>
+      </div>
+
     </div>
   )
 }
