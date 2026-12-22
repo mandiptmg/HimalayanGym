@@ -51,7 +51,7 @@ const Navbar = () => {
   }, [])
   return (
     <div className={`${active} sticky z-20 top-0`}>
-      <nav className='h-24 w-[90vw] md:container mx-auto flex items-center justify-between '>
+      <nav className='h-24 w-[90vw]  mx-auto flex items-center justify-between '>
         <a href='#1'>
           <h1 className='text-3xl font-bold'>HimalayanFit</h1>
         </a>

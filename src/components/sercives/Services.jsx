@@ -17,7 +17,7 @@ const caregories = [
 const Services = () => {
   return (
     <div id='3' className='py-10'>
-      <div className='w-[90vw] md:container mx-auto gap-10  grid lg:grid-cols-[0.6fr,2fr]'>
+      <div className='w-[90vw]  mx-auto gap-10  grid lg:grid-cols-[0.6fr,2fr]'>
         <div className='space-y-5 bg-[#292B2C] p-6'>
           <h1 className='text-sm font-bold uppercase '>our service</h1>
           <h1 className=' text-5xl font-bold uppercase '>service</h1>

@@ -9,7 +9,7 @@ const Faq = () => {
   return (
     <div id='5' className="">
       <div className='bg-[url(https://c4.wallpaperflare.com/wallpaper/174/3/587/bodybuilding-working-out-skinny-sports-wallpaper-preview.jpg)] bg-no-repeat bg-fixed bg-top bg-blend-overlay h-full bg-black/80 bg-cover py-20'>
-        <div className='md:container w-[90vw] h-full grid items-center mx-auto'>
+        <div className=' w-[90vw] h-full grid items-center mx-auto'>
           <div className='space-y-4'>
             <h1 className='text-base font-bold uppercase'>
               ANSWERS ON QUESTIONS

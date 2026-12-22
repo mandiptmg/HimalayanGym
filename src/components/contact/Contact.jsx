@@ -9,7 +9,7 @@ import {
 const Contact = () => {
   return (
     <div className='py-20' id='7'>
-      <div className='md:container w-[90vw] mx-auto'>
+      <div className=' w-[90vw] mx-auto'>
         <div className='space-y-4'>
           <h1 className='font-bold uppercase text-sm md:text-base'>address</h1>
           <h1 className='text-3xl md:text-4xl font-bold uppercase '>

@@ -2,7 +2,7 @@
 const SignUp = () => {
   return (
     <div className='py-28' id='contact'>
-      <div className='md:container w-[90vw] mx-auto'>
+      <div className=' w-[90vw] mx-auto'>
         <div className='space-y-2'>
           <h1 className='md:text-base uppercase font-bold text-sm'>booking</h1>
           <p className='md:text-4xl font-bold uppercase text-3xl'>
